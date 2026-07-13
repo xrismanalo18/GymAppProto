@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Book a pickleball court or join the gym at Fit Society — your place to move, play and belong." />
+    <meta name="theme-color" content="#0757e8" />
+    <title>Fit Society — Pickleball & Fitness</title>
+    <link rel="preload" as="image" href="assets/fit-society-filipino-pickleball-hero-v2.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Fit Society home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M10 5h28a5 5 0 0 1 5 5v28a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5Z" />
+          <path class="brand-ball" d="M15 14h18a4 4 0 0 1 4 4v3H22v5h12v7H22v8h-8V15a1 1 0 0 1 1-1Z" />
+          <circle class="brand-hole" cx="33" cy="11" r="2" />
+        </svg>
+        <span><b>FIT</b> SOCIETY</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#play">Play</a>
+        <a href="#membership">Membership</a>
+        <a href="#experience">The club</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="text-button" data-login>Log in</button>
+        <a class="button button-small button-dark" href="#booking">Book a court <span>↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="#play">Play pickleball</a>
+        <a href="#membership">Membership</a>
+        <a href="#experience">The club</a>
+        <a href="#faq">FAQ</a>
+        <button class="text-button" data-login>Member log in</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Friends playing pickleball on a bright indoor court"></div>
+        <div class="hero-wash"></div>
+        <div class="hero-content">
+          <p class="eyebrow light"><span></span> Move. Play. Belong.</p>
+          <h1 id="hero-title">Your new favorite<br /><em>place to play.</em></h1>
+          <p class="hero-copy">Indoor pickleball, a gym that works for real life, and a community that makes showing up the best part.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#booking">Find a court <span>↗</span></a>
+            <a class="play-link" href="#experience"><span class="play-icon">▶</span> See the club <small>01:12</small></a>
+          </div>
+        </div>
+        <div class="hero-stat" aria-label="Club rating">
+          <div class="avatars" aria-hidden="true"><span>JM</span><span>AR</span><span>TS</span></div>
+          <div><b>4.9 <span class="stars">★★★★★</span></b><small>Loved by 2,400+ locals</small></div>
+        </div>
+        <a class="scroll-cue" href="#booking" aria-label="Scroll to booking">↓</a>
+      </section>
+
+      <section class="booking-section" id="booking" aria-labelledby="booking-title">
+        <div class="section-heading booking-heading">
+          <div>
+            <p class="eyebrow"><span></span> Court finder</p>
+            <h2 id="booking-title">Pick a time.<br /><em>Bring your people.</em></h2>
+          </div>
+          <p>Six climate-controlled courts. Easy online booking. No membership required.</p>
+        </div>
+
+        <div class="booking-shell">
+          <div class="booking-controls">
+            <div class="date-strip" role="group" aria-label="Choose a date">
+              <button class="date-card active" data-date="Today, Jul 13"><small>Today</small><b>13</b><span>MON</span></button>
+              <button class="date-card" data-date="Tuesday, Jul 14"><small>Tue</small><b>14</b><span>JUL</span></button>
+              <button class="date-card" data-date="Wednesday, Jul 15"><small>Wed</small><b>15</b><span>JUL</span></button>
+              <button class="date-card" data-date="Thursday, Jul 16"><small>Thu</small><b>16</b><span>JUL</span></button>
+              <button class="date-card" data-date="Friday, Jul 17"><small>Fri</small><b>17</b><span>JUL</span></button>
+              <button class="date-card" data-date="Saturday, Jul 18"><small>Sat</small><b>18</b><span>JUL</span></button>
+            </div>
+            <div class="filter-row">
+              <div class="segmented" role="group" aria-label="Time of day">
+                <button class="active" data-filter="all">All day</button>
+                <button data-filter="morning">Morning</button>
+                <button data-filter="afternoon">Afternoon</button>
+                <button data-filter="evening">Evening</button>
+              </div>
+              <label class="select-wrap">Duration
+                <select id="duration-select" aria-label="Booking duration"><option value="60">60 min</option><option value="90">90 min</option><option value="120">120 min</option></select>
+              </label>
+            </div>
+          </div>
+
+          <div class="availability-head">
+            <p><span class="live-dot"></span> <b>18 slots available</b> <span id="chosen-date">Today, Jul 13</span></p>
+            <small>Prices shown per court</small>
+          </div>
+          <div class="slot-grid" id="slot-grid" aria-live="polite"></div>
+          <button class="show-more" id="show-more" type="button">Show all available times <span>↓</span></button>
+        </div>
+      </section>
+
+      <section class="manifesto" id="play">
+        <div class="marquee" aria-hidden="true"><div>PLAY MORE • FEEL BETTER • FIND YOUR PEOPLE • PLAY MORE • FEEL BETTER • FIND YOUR PEOPLE •</div></div>
+        <div class="manifesto-grid">
+          <div class="manifesto-number">01 <span>/ 03</span></div>
+          <div>
+            <p class="eyebrow light"><span></span> More than a gym</p>
+            <h2>Fitness is better<br />when it feels like <em>play.</em></h2>
+          </div>
+          <div class="manifesto-copy">
+            <p>Come for a rally. Stay for the people. Fit Society is designed to make movement social, simple, and something you actually look forward to.</p>
+            <a href="#experience">Why we're different <span>→</span></a>
+          </div>
+        </div>
+        <div class="feature-strip">
+          <article><span>◉</span><div><b>6 indoor courts</b><small>Pro surfaces. Perfect light.</small></div></article>
+          <article><span>✦</span><div><b>Full fitness floor</b><small>Strength, cardio & mobility.</small></div></article>
+          <article><span>◎</span><div><b>Open to everyone</b><small>Beginners genuinely welcome.</small></div></article>
+          <article><span>↗</span><div><b>Open 5am–11pm</b><small>Move on your schedule.</small></div></article>
+        </div>
+      </section>
+
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Choose your move</p>
+            <h2 id="experience-title">One club.<br /><em>More ways to feel good.</em></h2>
+          </div>
+          <p>Whether you play, train, or do a little of both—there's room for you here.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card court-card">
+            <div class="card-art court-art" aria-hidden="true"><span class="court-ball"></span><span class="paddle"></span></div>
+            <div class="card-copy"><span>01 / PLAY</span><h3>Pickleball</h3><p>Drop in for a game or make it your weekly ritual.</p><a href="#booking" aria-label="Book pickleball">↗</a></div>
+          </article>
+          <article class="experience-card gym-card">
+            <div class="card-art gym-art" aria-hidden="true"><i></i><i></i><i></i><b>STRONG<br />LOOKS<br />DIFFERENT<br />ON EVERYONE.</b></div>
+            <div class="card-copy"><span>02 / TRAIN</span><h3>The Gym</h3><p>Everything you need. None of the intimidation.</p><a href="#membership" aria-label="Explore the gym">↗</a></div>
+          </article>
+          <article class="experience-card community-card">
+            <div class="card-art community-art" aria-hidden="true"><span>GOOD<br />GAMES.</span><span>BETTER<br />PEOPLE.</span></div>
+            <div class="card-copy"><span>03 / BELONG</span><h3>Community</h3><p>Leagues, socials, and familiar faces every visit.</p><a href="#community" aria-label="Discover our community">↗</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="membership" id="membership" aria-labelledby="membership-title">
+        <div class="membership-intro">
+          <p class="eyebrow light"><span></span> Memberships</p>
+          <h2 id="membership-title">Built for your<br /><em>kind of active.</em></h2>
+          <p>Clear pricing. No long contracts. Pause or cancel whenever life changes.</p>
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button class="active" data-billing="monthly">Monthly</button><button data-billing="annual">Annual <span>save 15%</span></button>
+          </div>
+        </div>
+        <div class="plans">
+          <article class="plan-card">
+            <span class="plan-label">GYM</span><h3>Move</h3><p>For building your routine.</p>
+            <div class="price"><sup>₱</sup><b data-monthly="1499" data-annual="1274">1,499</b><span>/ mo</span></div>
+            <ul><li>Unlimited gym access</li><li>Fitness orientation</li><li>Member app & tracking</li><li>1 guest pass / month</li></ul>
+            <button class="button button-outline plan-button" data-plan="Move">Choose Move <span>→</span></button>
+          </article>
+          <article class="plan-card featured">
+            <div class="popular">MOST POPULAR</div><span class="plan-label">GYM + PLAY</span><h3>All In</h3><p>For people who want both.</p>
+            <div class="price"><sup>₱</sup><b data-monthly="2999" data-annual="2549">2,999</b><span>/ mo</span></div>
+            <ul><li>Everything in Move</li><li>4 court hours / month</li><li>7-day advance booking</li><li>League entry discounts</li></ul>
+            <button class="button button-lime plan-button" data-plan="All In">Choose All In <span>→</span></button>
+          </article>
+          <article class="plan-card">
+            <span class="plan-label">PLAY</span><h3>Rally</h3><p>For dedicated court time.</p>
+            <div class="price"><sup>₱</sup><b data-monthly="2199" data-annual="1869">2,199</b><span>/ mo</span></div>
+            <ul><li>6 court hours / month</li><li>10-day advance booking</li><li>Free paddle rentals</li><li>Open play included</li></ul>
+            <button class="button button-outline plan-button" data-plan="Rally">Choose Rally <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="community" id="community" aria-labelledby="community-title">
+        <div class="quote-mark">“</div>
+        <blockquote id="community-title">I joined for the courts.<br />I stayed because <em>everyone<br />learned my name.</em></blockquote>
+        <div class="member-byline"><span class="member-avatar">MI</span><div><b>Mika I.</b><small>Member since 2024 • Plays Tuesdays</small></div></div>
+        <div class="community-stats"><div><b>2.4k</b><span>ACTIVE MEMBERS</span></div><div><b>38</b><span>WEEKLY OPEN PLAYS</span></div><div><b>4.9</b><span>AVERAGE RATING</span></div></div>
+      </section>
+
+      <section class="first-visit">
+        <div><p class="eyebrow"><span></span> Your first visit</p><h2>New here?<br /><em>We've got you.</em></h2></div>
+        <ol>
+          <li><span>01</span><div><b>Book online in seconds</b><p>Pick your time, court, and duration. We'll send everything you need.</p></div></li>
+          <li><span>02</span><div><b>Arrive 10 minutes early</b><p>Our host will show you around and help with gear if you need it.</p></div></li>
+          <li><span>03</span><div><b>Play your way</b><p>No dress code. No pressure. Just good movement and good people.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div><p class="eyebrow"><span></span> Good to know</p><h2 id="faq-title">Questions,<br /><em>answered.</em></h2><p>Still curious? Call us at <a href="tel:+63285550123">(02) 8555 0123</a>.</p></div>
+        <div class="accordion">
+          <details><summary>Do I need to be a member to book a court?<span>+</span></summary><p>No. Everyone can reserve a court at the standard rate. Members receive included court hours and earlier booking access depending on their plan.</p></details>
+          <details><summary>What should I bring?<span>+</span></summary><p>Wear comfortable athletic clothing and court-safe shoes. Bring a paddle if you have one, or rent one at the front desk.</p></details>
+          <details><summary>Can beginners join open play?<span>+</span></summary><p>Absolutely. Beginner-friendly sessions are clearly marked, and our hosts will help match you with the right group.</p></details>
+          <details><summary>What is the cancellation policy?<span>+</span></summary><p>Cancel up to 12 hours before your reservation for a full credit. Late cancellations are charged at the booked rate.</p></details>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <p class="eyebrow light"><span></span> Ready when you are</p>
+        <h2>Let's move<br /><em>together.</em></h2>
+        <div><a class="button button-lime" href="#booking">Book your court <span>↗</span></a><button class="button button-white plan-button" data-plan="Fit Society membership">Explore membership <span>→</span></button></div>
+        <div class="cta-ball" aria-hidden="true">··<br />· ·<br />···</div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-main">
+        <div><a class="brand footer-brand" href="#top"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 5h28a5 5 0 0 1 5 5v28a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V10a5 5 0 0 1 5-5Z" /><path class="brand-ball" d="M15 14h18a4 4 0 0 1 4 4v3H22v5h12v7H22v8h-8V15a1 1 0 0 1 1-1Z" /></svg><span><b>FIT</b> SOCIETY</span></a><p>A better place to move, play, and belong.</p></div>
+        <div><b>EXPLORE</b><a href="#booking">Book a court</a><a href="#membership">Memberships</a><a href="#experience">Our club</a></div>
+        <div><b>VISIT</b><p>240 Rally Way<br />Bonifacio Global City, Taguig</p><p>Mon–Sun<br />5:00am–11:00pm</p></div>
+        <div><b>STAY IN THE LOOP</b><p>Games, events, and good news.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required /><button aria-label="Subscribe">→</button></form><small id="newsletter-status" aria-live="polite"></small></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Fit Society</span><div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Instagram</a></div><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+    <dialog class="booking-dialog" id="booking-dialog">
+      <button class="dialog-close" aria-label="Close booking">×</button>
+      <div class="dialog-step booking-form-step">
+        <p class="eyebrow"><span></span> Reserve your court</p><h2>You're one rally<br /><em>away.</em></h2>
+        <div class="reservation-summary"><div><small>DATE</small><b id="modal-date">Today, Jul 13</b></div><div><small>TIME</small><b id="modal-time">5:30 PM</b></div><div><small>DURATION</small><b id="modal-duration">60 min</b></div><div><small>TOTAL</small><b id="modal-price">₱850</b></div></div>
+        <form id="booking-form">
+          <div class="field-row"><label>First name<input name="firstName" required autocomplete="given-name" /></label><label>Last name<input name="lastName" required autocomplete="family-name" /></label></div>
+          <label>Email address<input name="email" type="email" required autocomplete="email" /></label>
+          <label>Phone number<input name="phone" type="tel" required autocomplete="tel" /></label>
+          <label class="check"><input type="checkbox" required /><span>I agree to the 12-hour cancellation policy.</span></label>
+          <button class="button button-dark submit-booking" type="submit">Confirm reservation <span>→</span></button>
+        </form>
+      </div>
+      <div class="dialog-step success-step" hidden><div class="success-icon">✓</div><p class="eyebrow"><span></span> Court confirmed</p><h2>Game<br /><em>on.</em></h2><p id="success-copy"></p><button class="button button-dark dialog-done">Done</button></div>
+    </dialog>
+
+    <dialog class="join-dialog" id="join-dialog">
+      <button class="dialog-close" aria-label="Close membership form">×</button>
+      <p class="eyebrow"><span></span> Join the society</p><h2>Start with<br /><em id="selected-plan">All In.</em></h2><p>Leave your details and our team will get you moving.</p>
+      <form id="join-form"><label>Full name<input required autocomplete="name" /></label><label>Email address<input type="email" required autocomplete="email" /></label><label>Phone number<input type="tel" required autocomplete="tel" /></label><button class="button button-dark" type="submit">Request membership <span>→</span></button></form>
+      <div class="join-success" hidden><div class="success-icon">✓</div><h3>You're on the list.</h3><p>We'll be in touch within one business day.</p></div>
+    </dialog>
+  </body>
+</html>
